@@ -1,8 +1,8 @@
 import React from "react";
 import Status from "./Status";
-const TaskStatus = ({ viewTickets }) => {
+const TaskStatus = ({ viewTickets, handleStatus }) => {
   const totalTask = viewTickets.length;
-  console.log(viewTickets);
+  //   console.log(viewTickets);
   return (
     <div>
       {totalTask == 0 ? (
@@ -10,7 +10,11 @@ const TaskStatus = ({ viewTickets }) => {
       ) : (
         <div>
           {viewTickets.map((data) => (
-            <Status key={data.id} data={data}></Status>
+            <Status
+              key={data.id}
+              data={data}
+              handleStatus={handleStatus}
+            ></Status>
           ))}
         </div>
       )}
