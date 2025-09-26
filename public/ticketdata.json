@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "title": "Login issue",
+    "description": "User cannot log into the system with correct credentials.",
+    "customer": "John Doe",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-01"
+  },
+  {
+    "id": 2,
+    "title": "Payment failure",
+    "description": "Payment not going through despite multiple attempts.",
+    "customer": "Alice Smith",
+    "priority": "Critical",
+    "status": "Open",
+    "createdAt": "2025-09-02"
+  },
+  {
+    "id": 3,
+    "title": "Slow website",
+    "description": "Pages are taking too long to load on Chrome browser.",
+    "customer": "David Johnson",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-03"
+  },
+  {
+    "id": 4,
+    "title": "Email notifications not sent",
+    "description": "Customer is not receiving confirmation emails.",
+    "customer": "Emma Brown",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-04"
+  },
+  {
+    "id": 5,
+    "title": "Mobile app crash",
+    "description": "App crashes when opening profile page.",
+    "customer": "Chris Evans",
+    "priority": "Critical",
+    "status": "Open",
+    "createdAt": "2025-09-05"
+  },
+  {
+    "id": 6,
+    "title": "Password reset issue",
+    "description": "Password reset link expired immediately after receiving.",
+    "customer": "Sophia Wilson",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-06"
+  },
+  {
+    "id": 7,
+    "title": "Cart not updating",
+    "description": "Items added to cart are not showing properly.",
+    "customer": "Liam Anderson",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-07"
+  },
+  {
+    "id": 8,
+    "title": "Incorrect billing",
+    "description": "Customer charged twice for the same order.",
+    "customer": "Olivia Martinez",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-09-08"
+  },
+  {
+    "id": 9,
+    "title": "Broken image link",
+    "description": "Product image not displaying on details page.",
+    "customer": "Noah Taylor",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-09-09"
+  },
+  {
+    "id": 10,
+    "title": "Search not working",
+    "description": "Search bar returns no results even for valid products.",
+    "customer": "Isabella Thomas",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-10"
+  },
+  {
+    "id": 11,
+    "title": "Coupon code invalid",
+    "description": "Valid coupon code is being marked as invalid.",
+    "customer": "James White",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-09-11"
+  },
+  {
+    "id": 12,
+    "title": "Profile picture upload failed",
+    "description": "Customer cannot upload profile picture on dashboard.",
+    "customer": "Mia Harris",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-12"
+  },
+  {
+    "id": 13,
+    "title": "Order not delivered",
+    "description": "Customer order has not been delivered after 10 days.",
+    "customer": "Ethan Clark",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-13"
+  },
+  {
+    "id": 14,
+    "title": "Refund request pending",
+    "description": "Customer refund request has not been processed.",
+    "customer": "Ava Lewis",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-14"
+  }
+]
