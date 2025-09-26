@@ -8,11 +8,15 @@ const fetchData = fetch("ticketdata.json").then((res) => res.json());
 function App() {
   return (
     <>
-      <div className="bg-amber-200">
+      <div className="bg-[#FAFAFA]">
         <Navbar></Navbar>
-        <Suspense fallback={<h1>Tickets are loading.....</h1>}>
-          <Tickets fetchData={fetchData}></Tickets>
-        </Suspense>
+        <div className="flex justify-center">
+          <div className="max-w-[1440px] w-full border-2 border-red-600">
+            <Suspense fallback={<h1>Tickets are loading.....</h1>}>
+              <Tickets fetchData={fetchData}></Tickets>
+            </Suspense>
+          </div>
+        </div>
       </div>
     </>
   );

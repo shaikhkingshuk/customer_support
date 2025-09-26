@@ -6,9 +6,11 @@ const TaskStatus = ({ viewTickets, handleStatus }) => {
   return (
     <div>
       {totalTask == 0 ? (
-        <h1>Select a ticket to add to Task Status</h1>
+        <h1 className="text-[#627382]">
+          Select a ticket to add to Task Status
+        </h1>
       ) : (
-        <div>
+        <div className="mt-[10px]">
           {viewTickets.map((data) => (
             <Status
               key={data.id}

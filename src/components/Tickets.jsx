@@ -1,12 +1,13 @@
 import React, { use, useState } from "react";
 import Ticket from "./Ticket";
 import TaskStatus from "./TaskStatus";
+import ResolvedStatus from "./ResolvedStatus";
 
 const Tickets = ({ fetchData }) => {
   const data = use(fetchData);
   const [mainData, setMainData] = useState(data);
   const [viewTickets, setViewTickets] = useState([]);
-  const [viewStatus, setviewStatus] = useState([]);
+  const [resolvedStat, setResolvedStat] = useState([]);
 
   const handleViewTickets = (data) => {
     const allTasks = [...viewTickets, data];
@@ -20,14 +21,15 @@ const Tickets = ({ fetchData }) => {
     setMainData(updatedData);
     const updatedStatus = viewTickets.filter((val) => val.id !== statusId);
     setViewTickets(updatedStatus);
-    // console.log(statusId);
+    //  setResolvedStat(...resolvedStat, statusData);
+    setResolvedStat([...resolvedStat, statusData]);
   };
   return (
     <>
       <div className="flex flex-row">
         <div className="w-3/4">
           <h1 className="font-semibold text-[24px]">Customer Tickets</h1>
-          <div className="grid grid-cols-2 gap-[10px]">
+          <div className="grid grid-cols-2 gap-[10px] mt-[10px]">
             {mainData.map((val) => (
               <Ticket
                 key={val.id}
@@ -37,15 +39,23 @@ const Tickets = ({ fetchData }) => {
             ))}
           </div>
         </div>
-        <div className="font-semibold text-[24px] w-1/4">
-          <h1></h1>Task status
+        <div className="w-1/4">
           <div>
-            {
-              <TaskStatus
-                viewTickets={viewTickets}
-                handleStatus={handleStatus}
-              ></TaskStatus>
-            }
+            <h1 className="font-semibold text-[24px]">Task status</h1>
+            <div>
+              {
+                <TaskStatus
+                  viewTickets={viewTickets}
+                  handleStatus={handleStatus}
+                ></TaskStatus>
+              }
+            </div>
+          </div>
+          <div className="mt-[30px]">
+            <h1 className="font-semibold text-[24px]">Resolved Task</h1>
+            <div>
+              {<ResolvedStatus resolvedStat={resolvedStat}></ResolvedStatus>}
+            </div>
           </div>
         </div>
       </div>

@@ -6,7 +6,7 @@ const Ticket = ({ data, handleViewTickets }) => {
   //   console.log(handleViewTickets);
   const [dataStatus, setDataStatus] = useState(data.status);
   return (
-    <div className="h-[148px] w-[513px] bg-white ">
+    <div className="h-[148px] w-[513px] bg-white shadow-md ">
       <div
         onClick={() => {
           setDataStatus("In-progress");
@@ -14,21 +14,31 @@ const Ticket = ({ data, handleViewTickets }) => {
             handleViewTickets(data);
           }
         }}
-        className=" p-[15px] flex flex-col border-2 justify-between border-amber-500 h-full w-full"
+        className=" p-[15px] flex flex-col  justify-between h-full w-full"
       >
-        <div className="border-2 border-amber-500 font-medium text-[18px] flex flex-row justify-between items-center">
+        <div className=" font-medium text-[18px] flex flex-row justify-between items-center">
           <h1>{data.title}</h1>
-          <button className="p-[7px] px-[20px] bg-[#B9F8CF] rounded-4xl text-[#0B5E06]">
-            <span className="mr-[5px]">
+          <button
+            className={`p-[7px] px-[20px] ${
+              dataStatus === "Open"
+                ? "bg-[#B9F8CF] text-[#0B5E06]"
+                : "bg-[#F8F3B9] text-[#9C7700]"
+            }  rounded-4xl `}
+          >
+            <span
+              className={`mr-[5px] ${
+                dataStatus === "Open" ? " text-[#02A53B]" : " text-[#FEBB0C]"
+              }  `}
+            >
               <FontAwesomeIcon icon={faCircle} />
             </span>
             {dataStatus}
           </button>
         </div>
-        <div className="border-2 border-amber-500 text-[16px] text-[#627382]">
+        <div className=" text-[16px] text-[#627382]">
           <p>{data.description}</p>
         </div>
-        <div className="border-2 border-amber-500 flex flex-row justify-between text-[#627382]">
+        <div className=" flex flex-row justify-between text-[#627382]">
           <div className="flex flex-row">
             <h1>#{data.id}</h1>
             <h1
