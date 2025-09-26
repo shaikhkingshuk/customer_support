@@ -2,11 +2,14 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faCalendarDays, faCircle } from "@fortawesome/free-solid-svg-icons";
 import React from "react";
 
-const Ticket = ({ data }) => {
-  console.log(data);
+const Ticket = ({ data, handleViewTickets }) => {
+  //   console.log(handleViewTickets);
   return (
     <div className="h-[148px] w-[513px] bg-white ">
-      <div className=" p-[15px] flex flex-col border-2 justify-between border-amber-500 h-full w-full">
+      <div
+        onClick={() => handleViewTickets(data)}
+        className=" p-[15px] flex flex-col border-2 justify-between border-amber-500 h-full w-full"
+      >
         <div className="border-2 border-amber-500 font-medium text-[18px] flex flex-row justify-between items-center">
           <h1>{data.title}</h1>
           <button className="p-[7px] px-[20px] bg-[#B9F8CF] rounded-4xl text-[#0B5E06]">
