@@ -1,13 +1,19 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faCalendarDays, faCircle } from "@fortawesome/free-solid-svg-icons";
-import React from "react";
+import React, { useState } from "react";
 
 const Ticket = ({ data, handleViewTickets }) => {
   //   console.log(handleViewTickets);
+  const [dataStatus, setDataStatus] = useState(data.status);
   return (
     <div className="h-[148px] w-[513px] bg-white ">
       <div
-        onClick={() => handleViewTickets(data)}
+        onClick={() => {
+          setDataStatus("In-progress");
+          if (dataStatus === "Open") {
+            handleViewTickets(data);
+          }
+        }}
         className=" p-[15px] flex flex-col border-2 justify-between border-amber-500 h-full w-full"
       >
         <div className="border-2 border-amber-500 font-medium text-[18px] flex flex-row justify-between items-center">
@@ -16,7 +22,7 @@ const Ticket = ({ data, handleViewTickets }) => {
             <span className="mr-[5px]">
               <FontAwesomeIcon icon={faCircle} />
             </span>
-            {data.status}
+            {dataStatus}
           </button>
         </div>
         <div className="border-2 border-amber-500 text-[16px] text-[#627382]">
