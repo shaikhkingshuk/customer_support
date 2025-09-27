@@ -10,8 +10,8 @@ function App() {
     <>
       <div className="bg-[#FAFAFA]">
         <Navbar></Navbar>
-        <div className="flex justify-center">
-          <div className="max-w-[1440px] w-full border-2 border-red-600">
+        <div className="flex justify-center w-full border-8 border-amber-500">
+          <div className="lg:max-w-[1440px] w-full border-2 border-red-600">
             <Suspense fallback={<h1>Tickets are loading.....</h1>}>
               <Tickets fetchData={fetchData}></Tickets>
             </Suspense>

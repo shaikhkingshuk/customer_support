@@ -56,10 +56,12 @@ const Tickets = ({ fetchData }) => {
             <img src={vector2} className="w-1/3 h-full"></img>
           </div>
         </div>
-        <div className="flex flex-row">
+        <div className="flex flex-row gap-[40px]">
           <div className="w-3/4">
-            <h1 className="font-semibold text-[24px]">Customer Tickets</h1>
-            <div className="grid grid-cols-2 gap-[10px] mt-[10px]">
+            <h1 className="font-semibold text-[24px] text-black">
+              Customer Tickets
+            </h1>
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-[10px] mt-[10px]">
               {mainData.map((val) => (
                 <Ticket
                   key={val.id}
@@ -71,7 +73,9 @@ const Tickets = ({ fetchData }) => {
           </div>
           <div className="w-1/4">
             <div>
-              <h1 className="font-semibold text-[24px]">Task status</h1>
+              <h1 className="font-semibold text-[24px] text-black">
+                Task status
+              </h1>
               <div>
                 {
                   <TaskStatus
@@ -82,7 +86,9 @@ const Tickets = ({ fetchData }) => {
               </div>
             </div>
             <div className="mt-[30px]">
-              <h1 className="font-semibold text-[24px]">Resolved Task</h1>
+              <h1 className="font-semibold text-[24px] text-black">
+                Resolved Task
+              </h1>
               <div>
                 {<ResolvedStatus resolvedStat={resolvedStat}></ResolvedStatus>}
               </div>

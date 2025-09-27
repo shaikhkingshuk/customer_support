@@ -6,7 +6,7 @@ const Ticket = ({ data, handleViewTickets }) => {
   //   console.log(handleViewTickets);
   const [dataStatus, setDataStatus] = useState(data.status);
   return (
-    <div className="h-[148px] w-[513px] bg-white shadow-md ">
+    <div className="h-[148px] max-w-[513px] w-full bg-white shadow-md ">
       <div
         onClick={() => {
           setDataStatus("In-progress");
@@ -16,7 +16,7 @@ const Ticket = ({ data, handleViewTickets }) => {
         }}
         className=" p-[15px] flex flex-col  justify-between h-full w-full"
       >
-        <div className=" font-medium text-[18px] flex flex-row justify-between items-center">
+        <div className=" font-medium text-[18px] text-black flex flex-row justify-between items-center">
           <h1>{data.title}</h1>
           <button
             className={`p-[7px] px-[20px] ${
@@ -36,7 +36,7 @@ const Ticket = ({ data, handleViewTickets }) => {
           </button>
         </div>
         <div className=" text-[16px] text-[#627382]">
-          <p>{data.description}</p>
+          <p className="truncate">{data.description}</p>
         </div>
         <div className=" flex flex-row justify-between text-[#627382]">
           <div className="flex flex-row">
