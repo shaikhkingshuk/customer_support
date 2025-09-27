@@ -2,6 +2,7 @@ import { Suspense } from "react";
 import "./App.css";
 import Navbar from "./components/Navbar";
 import Tickets from "./components/Tickets";
+import Footer from "./components/Footer";
 
 const fetchData = fetch("ticketdata.json").then((res) => res.json());
 
@@ -17,6 +18,7 @@ function App() {
             </Suspense>
           </div>
         </div>
+        <Footer></Footer>
       </div>
     </>
   );
