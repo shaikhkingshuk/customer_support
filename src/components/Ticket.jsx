@@ -6,7 +6,7 @@ const Ticket = ({ data, handleViewTickets }) => {
   //   console.log(handleViewTickets);
   const [dataStatus, setDataStatus] = useState(data.status);
   return (
-    <div className="h-[148px] max-w-[513px] w-full bg-white shadow-md ">
+    <div className="h-[148px] w-full sm:max-w-[513px] sm:w-full bg-white shadow-md ">
       <div
         onClick={() => {
           setDataStatus("In-progress");

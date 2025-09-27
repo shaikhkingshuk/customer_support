@@ -35,7 +35,7 @@ const Tickets = ({ fetchData }) => {
     <>
       <div className="flex flex-col">
         <div className="flex flex-col lg:flex-row gap-[25px] my-[80px]">
-          <div className="h-[250px] flex  flex-row justify-between items-center rounded-2xl w-full lg:w-1/2 bg-[linear-gradient(to_right,#632EE3,#9F62F2)] bg-cover">
+          <div className="h-[200px] sm:h-[250px] flex  flex-row justify-between items-center rounded-2xl w-full lg:w-1/2 bg-[linear-gradient(to_right,#632EE3,#9F62F2)] bg-cover">
             <img src={vector1} className="w-1/3 h-full"></img>
             <div className="w-1/3 flex flex-col justify-center items-center">
               <h1 className="text-[24px] text-white mb-[10px]">In-Progress</h1>
@@ -45,7 +45,7 @@ const Tickets = ({ fetchData }) => {
             </div>
             <img src={vector2} className="w-1/3 h-full"></img>
           </div>
-          <div className="h-[250px] flex  flex-row justify-between items-center rounded-2xl w-full lg:w-1/2 bg-[linear-gradient(to_right,#54CF68,#00827A)] bg-cover">
+          <div className="h-[200px] sm:h-[250px] flex  flex-row justify-between items-center rounded-2xl w-full lg:w-1/2 bg-[linear-gradient(to_right,#54CF68,#00827A)] bg-cover">
             <img src={vector1} className="w-1/3 h-full"></img>
             <div className="w-1/3 flex flex-col justify-center items-center">
               <h1 className="text-[24px] text-white mb-[10px]">Resolved</h1>
@@ -56,12 +56,12 @@ const Tickets = ({ fetchData }) => {
             <img src={vector2} className="w-1/3 h-full"></img>
           </div>
         </div>
-        <div className="flex flex-row gap-[40px]">
-          <div className="w-3/4">
+        <div className="flex flex-col sm:flex-row gap-[40px]">
+          <div className="w-full sm:w-3/5 lg:w-3/4 ">
             <h1 className="font-semibold text-[24px] text-black">
               Customer Tickets
             </h1>
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-[10px] mt-[10px]">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-[10px] mt-[10px] ">
               {mainData.map((val) => (
                 <Ticket
                   key={val.id}
@@ -71,7 +71,7 @@ const Tickets = ({ fetchData }) => {
               ))}
             </div>
           </div>
-          <div className="w-1/4">
+          <div className="w-full sm:w-2/5 lg:w-1/4 ">
             <div>
               <h1 className="font-semibold text-[24px] text-black">
                 Task status

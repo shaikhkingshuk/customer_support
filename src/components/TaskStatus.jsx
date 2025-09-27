@@ -10,7 +10,7 @@ const TaskStatus = ({ viewTickets, handleStatus }) => {
           Select a ticket to add to Task Status
         </h1>
       ) : (
-        <div className="mt-[10px]">
+        <div className="mt-[10px] border-5 border-grey h-[300px] overflow-auto">
           {viewTickets.map((data) => (
             <Status
               key={data.id}

@@ -2,8 +2,8 @@ import React from "react";
 
 const Status = ({ data, handleStatus }) => {
   return (
-    <div className="rounded-sm shadow-md h-[113px] w-[358px] bg-white flex flex-col justify-between  p-[16px] mb-[10px]">
-      <h1 className="text-[18px] font-medium">{data.title}</h1>
+    <div className="rounded-sm shadow-md h-[113px] w-full bg-white flex flex-col justify-between  p-[16px] mb-[10px]">
+      <h1 className="text-[18px] text-black font-medium">{data.title}</h1>
       <button
         onClick={() => {
           handleStatus(data);
