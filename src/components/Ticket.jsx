@@ -1,10 +1,11 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faCalendarDays, faCircle } from "@fortawesome/free-solid-svg-icons";
 import React, { useState } from "react";
+import { toast } from "react-toastify";
 
 const Ticket = ({ data, handleViewTickets }) => {
-  //   console.log(handleViewTickets);
   const [dataStatus, setDataStatus] = useState(data.status);
+  const ticketCardToast = () => toast.success(" In-Progress !");
   return (
     <div className="h-[148px] w-full sm:max-w-[513px] sm:w-full bg-white shadow-md ">
       <div
@@ -12,6 +13,7 @@ const Ticket = ({ data, handleViewTickets }) => {
           setDataStatus("In-progress");
           if (dataStatus === "Open") {
             handleViewTickets(data);
+            ticketCardToast();
           }
         }}
         className=" p-[15px] flex flex-col  justify-between h-full w-full"

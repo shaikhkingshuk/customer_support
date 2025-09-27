@@ -3,12 +3,14 @@ import "./App.css";
 import Navbar from "./components/Navbar";
 import Tickets from "./components/Tickets";
 import Footer from "./components/Footer";
+import { ToastContainer } from "react-toastify";
 
 const fetchData = fetch("ticketdata.json").then((res) => res.json());
 
 function App() {
   return (
     <>
+      <ToastContainer />
       <div className="bg-[#FAFAFA]">
         <Navbar></Navbar>
         <div className="flex justify-center w-full ">
