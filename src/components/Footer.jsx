@@ -8,7 +8,7 @@ import {
 import { faEnvelope } from "@fortawesome/free-solid-svg-icons";
 const Footer = () => {
   return (
-    <div className=" h-auto lg:h-[432px] w-full bg-black flex flex-col items-center justify-between">
+    <div className=" h-auto lg:h-[432px] w-full bg-black flex flex-col items-center justify-between mt-[80px]">
       <div className="w-6/7 flex flex-col  lg:flex-row justify-between mt-[80px] gap-[10px]">
         <div className="w-full lg:w-[350px]">
           <h1 className="font-medium text-[20px]">CS — Ticket System</h1>
@@ -114,7 +114,7 @@ const Footer = () => {
           </div>
         </div>
       </div>
-      <div className="h-[54px] border-t-2 border-grey w-6/7 flex justify-center items-end mb-[30px]">
+      <div className="h-[54px] border-t-2 border-grey w-6/7 flex justify-center items-end mb-[30px] text-[#fafafa]">
         © 2025 CS — Ticket System. All rights reserved.
       </div>
     </div>

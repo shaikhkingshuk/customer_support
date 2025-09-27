@@ -4,7 +4,7 @@
     "title": "Login issue",
     "description": "User cannot log into the system with correct credentials.",
     "customer": "John Doe",
-    "priority": "High",
+    "priority": "HIGH",
     "status": "Open",
     "createdAt": "2025-09-01"
   },
@@ -13,7 +13,7 @@
     "title": "Payment failure",
     "description": "Payment not going through despite multiple attempts.",
     "customer": "Alice Smith",
-    "priority": "Critical",
+    "priority": "LOW",
     "status": "Open",
     "createdAt": "2025-09-02"
   },
@@ -22,7 +22,7 @@
     "title": "Slow website",
     "description": "Pages are taking too long to load on Chrome browser.",
     "customer": "David Johnson",
-    "priority": "Medium",
+    "priority": "MEDIUM",
     "status": "Open",
     "createdAt": "2025-09-03"
   },
@@ -31,7 +31,7 @@
     "title": "Email notifications not sent",
     "description": "Customer is not receiving confirmation emails.",
     "customer": "Emma Brown",
-    "priority": "High",
+    "priority": "HIGH",
     "status": "Open",
     "createdAt": "2025-09-04"
   },
@@ -40,7 +40,7 @@
     "title": "Mobile app crash",
     "description": "App crashes when opening profile page.",
     "customer": "Chris Evans",
-    "priority": "Critical",
+    "priority": "LOW",
     "status": "Open",
     "createdAt": "2025-09-05"
   },
@@ -49,7 +49,7 @@
     "title": "Password reset issue",
     "description": "Password reset link expired immediately after receiving.",
     "customer": "Sophia Wilson",
-    "priority": "Medium",
+    "priority": "MEDIUM",
     "status": "Open",
     "createdAt": "2025-09-06"
   },
@@ -58,7 +58,7 @@
     "title": "Cart not updating",
     "description": "Items added to cart are not showing properly.",
     "customer": "Liam Anderson",
-    "priority": "High",
+    "priority": "HIGH",
     "status": "Open",
     "createdAt": "2025-09-07"
   },
@@ -67,7 +67,7 @@
     "title": "Incorrect billing",
     "description": "Customer charged twice for the same order.",
     "customer": "Olivia Martinez",
-    "priority": "Low",
+    "priority": "LOW",
     "status": "Open",
     "createdAt": "2025-09-08"
   },
@@ -76,7 +76,7 @@
     "title": "Broken image link",
     "description": "Product image not displaying on details page.",
     "customer": "Noah Taylor",
-    "priority": "Low",
+    "priority": "LOW",
     "status": "Open",
     "createdAt": "2025-09-09"
   },
@@ -85,7 +85,7 @@
     "title": "Search not working",
     "description": "Search bar returns no results even for valid products.",
     "customer": "Isabella Thomas",
-    "priority": "Medium",
+    "priority": "MEDIUM",
     "status": "Open",
     "createdAt": "2025-09-10"
   },
@@ -94,7 +94,7 @@
     "title": "Coupon code invalid",
     "description": "Valid coupon code is being marked as invalid.",
     "customer": "James White",
-    "priority": "Low",
+    "priority": "LOW",
     "status": "Open",
     "createdAt": "2025-09-11"
   },
@@ -103,7 +103,7 @@
     "title": "Profile picture upload failed",
     "description": "Customer cannot upload profile picture on dashboard.",
     "customer": "Mia Harris",
-    "priority": "Medium",
+    "priority": "MEDIUM",
     "status": "Open",
     "createdAt": "2025-09-12"
   },
@@ -112,7 +112,7 @@
     "title": "Order not delivered",
     "description": "Customer order has not been delivered after 10 days.",
     "customer": "Ethan Clark",
-    "priority": "High",
+    "priority": "HIGH",
     "status": "Open",
     "createdAt": "2025-09-13"
   },
@@ -121,7 +121,7 @@
     "title": "Refund request pending",
     "description": "Customer refund request has not been processed.",
     "customer": "Ava Lewis",
-    "priority": "High",
+    "priority": "HIGH",
     "status": "Open",
     "createdAt": "2025-09-14"
   }

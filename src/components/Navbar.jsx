@@ -24,7 +24,7 @@ const Navbar = () => {
           </div>
           <ul
             tabIndex={0}
-            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
+            className="menu menu-sm dropdown-content bg-white rounded-box z-1 mt-3 w-52 p-2 shadow"
           >
             <li>
               <a href="/">Home</a>
@@ -74,7 +74,7 @@ const Navbar = () => {
           </ul>
         </div>
         <div className=" mr-[15px]">
-          <button className="p-[10px] text-white w-[120px] rounded-lg bg-gradient-to-r from-[#632EE3] to-[#9F62F2] font-semibold">
+          <button className="btn border-none p-[10px] text-white w-[120px] rounded-lg bg-gradient-to-r from-[#632EE3] to-[#9F62F2] font-semibold">
             + New Ticket
           </button>
         </div>

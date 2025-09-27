@@ -7,7 +7,7 @@ const Ticket = ({ data, handleViewTickets }) => {
   const [dataStatus, setDataStatus] = useState(data.status);
   const ticketCardToast = () => toast.success(" In-Progress !");
   return (
-    <div className="h-[148px] w-full sm:max-w-[513px] sm:w-full bg-white shadow-md ">
+    <div className="h-[148px] w-full sm:max-w-[513px] sm:w-full bg-white shadow-md rounded-sm">
       <div
         onClick={() => {
           setDataStatus("In-progress");
@@ -16,7 +16,7 @@ const Ticket = ({ data, handleViewTickets }) => {
             ticketCardToast();
           }
         }}
-        className=" p-[15px] flex flex-col  justify-between h-full w-full"
+        className=" p-[15px] flex flex-col  justify-between h-full w-full "
       >
         <div className=" font-medium text-[18px] text-black flex flex-row justify-between items-center">
           <h1>{data.title}</h1>
@@ -40,14 +40,14 @@ const Ticket = ({ data, handleViewTickets }) => {
         <div className=" text-[16px] text-[#627382]">
           <p className="truncate">{data.description}</p>
         </div>
-        <div className=" flex flex-row justify-between text-[#627382]">
-          <div className="flex flex-row">
+        <div className=" flex text-[14px] flex-row justify-between text-[#627382]">
+          <div className="flex flex-row font-medium">
             <h1>#{data.id}</h1>
             <h1
-              className={`ml-[10px] font-bold ${
-                data.priority === "High"
+              className={`ml-[10px]   ${
+                data.priority === "HIGH"
                   ? "text-red-500"
-                  : data.priority === "Medium"
+                  : data.priority === "MEDIUM"
                   ? "text-yellow-500"
                   : "text-green-500"
               }`}
